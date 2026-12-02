@@ -1,0 +1,280 @@
+/* Reset — subset of normalize + preflight used by the design */
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e2e8f0;
+}
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial,
+    'Noto Sans',
+    sans-serif,
+    'Apple Color Emoji',
+    'Segoe UI Emoji',
+    'Segoe UI Symbol',
+    'Noto Color Emoji';
+}
+body {
+  margin: 0;
+  line-height: inherit;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+button {
+  background-color: transparent;
+  background-image: none;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  padding: 0;
+  line-height: inherit;
+}
+:focus-visible {
+  outline: 2px solid #33d9b2;
+  outline-offset: 2px;
+}
+
+/* Page layout */
+.page-outer {
+  position: relative;
+}
+.dots {
+  display: none;
+  position: fixed;
+  right: 0;
+  top: 5%;
+  z-index: 0;
+}
+.page {
+  position: relative;
+  max-width: 1280px;
+  padding: 2rem;
+}
+
+/* Header */
+.header {
+  display: block;
+  margin-bottom: 1.5rem;
+}
+.logo-col {
+  width: 100%;
+  max-width: 200px;
+  margin: auto;
+}
+.logo {
+  transition: all 0.15s;
+}
+.logo:hover {
+  transform: scale(1.05);
+}
+.title-container {
+  line-height: 1.1rem;
+  margin-top: 9px;
+  color: #2c2c54;
+}
+.title1 {
+  display: inline-block;
+  font-size: 33px;
+  letter-spacing: 0.95rem;
+  font-weight: 650;
+  text-align: justify;
+  margin-left: 17px;
+}
+.title2 {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: 0.53rem;
+  margin-top: 1px;
+  text-align: justify;
+  margin-left: 17px;
+}
+.intro-wrap {
+  flex: none;
+  padding-top: 1.5rem;
+  text-align: justify;
+}
+.intro {
+  font-size: 18px;
+  color: #4a5568;
+  font-weight: 300;
+}
+.social {
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.social li {
+  display: inline;
+  padding-right: 1rem;
+}
+.social a {
+  display: inline-block;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 12px;
+  color: #4a5568;
+}
+.social a:hover {
+  color: #000;
+}
+
+/* Sections */
+.section {
+  display: block;
+  padding-top: 3rem;
+}
+.section-title {
+  padding-bottom: 1.5rem;
+}
+.section-title h2 {
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.5;
+  color: #4a5568;
+}
+.section-content {
+  flex: none;
+  font-size: 18px;
+  color: #4a5568;
+  font-weight: 300;
+}
+
+/* Summary items (projects, skills, education) */
+.item {
+  margin-bottom: 1.5rem;
+}
+.item-name {
+  font-weight: 600;
+  color: #1a202c;
+  padding-bottom: 0.25rem;
+}
+.item-name a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+.item-date {
+  font-size: inherit;
+  color: #4a5568;
+  font-weight: 300;
+  margin-left: 1.25rem;
+}
+.item-desc {
+  font-size: inherit;
+  color: #4a5568;
+  font-weight: 300;
+}
+.item-stack {
+  font-size: 14px;
+  color: #4a5568;
+  font-weight: 300;
+}
+
+/* Contact / email reveal */
+.reveal {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.reveal:hover {
+  color: #000;
+}
+.email-address {
+  text-decoration: underline;
+}
+.email-address:hover {
+  color: #000;
+}
+
+/* Footer */
+.footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top-width: 1px;
+  font-size: 12px;
+  color: #4a5568;
+  font-weight: 300;
+  line-height: 1.7;
+}
+.footer a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* Responsive — same breakpoints as previous design (480 / 768 / 1280) */
+@media (min-width: 480px) {
+  .page {
+    padding: 6rem;
+  }
+}
+@media (min-width: 768px) {
+  .header {
+    display: flex;
+  }
+  .intro-wrap {
+    flex: 1 1 0%;
+    padding-top: 0.25rem;
+    padding-left: 4rem;
+    text-align: left;
+  }
+  .section {
+    display: flex;
+  }
+  .section-title {
+    width: 100%;
+    max-width: 200px;
+    padding: 0;
+  }
+  .section-content {
+    flex: 1 1 0%;
+    padding-left: 4rem;
+  }
+}
+@media (min-width: 1280px) {
+  .dots {
+    display: block;
+  }
+}

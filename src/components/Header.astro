@@ -1,0 +1,34 @@
+---
+import { site } from '../data/site';
+---
+
+<header class="header">
+  <div class="logo-col">
+    <img
+      class="logo"
+      src="/thera_just_logo.svg"
+      width="1135"
+      height="500"
+      alt={site.name}
+    />
+    <h1 class="title-container">
+      <span class="title1">THERA</span>
+      <br />
+      <span class="title2">ENGINEERING</span>
+    </h1>
+  </div>
+  <div class="intro-wrap">
+    <div class="intro">
+      I'm Raphael ATALLAH, founder of Thera Engineering. <br />
+      I'm a senior software engineer working primarily with .NET technologies.
+      <br />
+      I have been building complex web applications professionally for the last eight
+      years and still love it! <br />
+      I'm based in the south of France, where it's nice and sunny 🌞
+    </div>
+    <ul class="social">
+      <li><a href={site.github}>GitHub</a></li>
+      <li><a href={site.linkedin}>LinkedIn</a></li>
+    </ul>
+  </div>
+</header>

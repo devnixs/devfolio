@@ -1,0 +1,18 @@
+---
+interface Props {
+  name: string;
+  description: string;
+  link?: string | false;
+  date?: string;
+  stack?: string;
+}
+
+const { name, description, link = false, date, stack } = Astro.props;
+---
+
+<div class="item">
+  <!-- prettier-ignore -->
+  <h3 class="item-name">{link ? <a href={link}>{name}</a> : <span>{name}</span>}{date && <span class="item-date">{date}</span>}</h3>
+  <p class="item-desc">{description}</p>
+  {stack && <p class="item-stack">{stack}</p>}
+</div>

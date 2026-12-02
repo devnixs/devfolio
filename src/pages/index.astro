@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Section from '../components/Section.astro';
+import SectionContact from '../components/SectionContact.astro';
+import SummaryItem from '../components/SummaryItem.astro';
+import { site } from '../data/site';
+---
+
+<Layout>
+  <Header />
+  {
+    site.projects.length > 0 && (
+      <Section title="Projects">
+        {site.projects.map((project) => (
+          <SummaryItem
+            name={project.name}
+            date={project.date}
+            description={project.description}
+            link={project.link}
+            stack={project.stack}
+          />
+        ))}
+      </Section>
+    )
+  }
+  <Section title="Skills">
+    {
+      site.skills.map((skill) => (
+        <SummaryItem name={skill.name} description={skill.description} />
+      ))
+    }
+  </Section>
+  {
+    site.education.length > 0 && (
+      <Section title="Education">
+        {site.education.map((entry) => (
+          <SummaryItem
+            name={entry.name}
+            description={entry.description}
+            link={entry.link}
+          />
+        ))}
+      </Section>
+    )
+  }
+  <SectionContact />
+</Layout>
