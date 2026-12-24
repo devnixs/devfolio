@@ -1,0 +1,102 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Section from '../../components/Section.astro';
+import SectionContact from '../../components/SectionContact.astro';
+import { site } from '../../data/site';
+---
+
+<Layout
+  title="Terms of Use | OpenClaw"
+  description="Terms of use of OpenClaw, a private personal assistant."
+  noindex
+>
+  <h1 class="page-title">OpenClaw: Terms of Use</h1>
+  <p class="item-desc">Last updated: December 24, 2026</p>
+
+  <Section title="The service">
+    <div class="prose">
+      <p>
+        OpenClaw is a private personal assistant operated by {site.name} (Thera Engineering),
+        referred to as "I" below. It connects to Google services, such as Google Calendar
+        and YouTube, to carry out tasks its user asks for. By using OpenClaw, you
+        accept these terms.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Access">
+    <div class="prose">
+      <p>
+        OpenClaw is intended for my own use. Nobody else may use it without my
+        permission, and I may withdraw that permission at any time.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Acceptable use">
+    <div class="prose">
+      <p>
+        You may only connect a Google account that you own or are authorized to
+        use. You must not use OpenClaw to break the law, infringe the rights of
+        others, or circumvent the limits of the services it connects to.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Google services">
+    <div class="prose">
+      <p>
+        Your use of Google services through OpenClaw remains subject to the <a
+          href="https://policies.google.com/terms">Google Terms of Service</a
+        >. By using its YouTube features, you agree to be bound by the <a
+          href="https://www.youtube.com/t/terms">YouTube Terms of Service</a
+        >. OpenClaw is not affiliated with or endorsed by Google.
+      </p>
+      <p>
+        You can revoke access at any time from the <a
+          href="https://myaccount.google.com/permissions"
+          >Google account permissions page</a
+        >.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="AI limitations">
+    <div class="prose">
+      <p>
+        OpenClaw relies on AI models, which can misunderstand requests or
+        produce incorrect results. You are responsible for checking important
+        information and the actions taken on your behalf.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Liability">
+    <div class="prose">
+      <p>
+        OpenClaw is provided free of charge, "as is", without any guarantee of
+        availability or accuracy. To the extent permitted by law, I am not
+        liable for damages resulting from its use.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Privacy">
+    <div class="prose">
+      <p>
+        The <a href="/openclaw/privacy/">Privacy Policy</a> explains how data is handled.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Changes & law">
+    <div class="prose">
+      <p>
+        These terms may change; the current version is always on this page. They
+        are governed by French law.
+      </p>
+    </div>
+  </Section>
+
+  <SectionContact />
+</Layout>

@@ -22,6 +22,7 @@ npm run preview  # serve dist/ locally
 | ---------------------- | --------------------------------------------------- |
 | `src/data/site.js`     | **Edit this.** All content: projects, skills, links |
 | `src/pages/`           | `index.astro`, `404.astro`                          |
+| `src/pages/openclaw/`  | Unlisted privacy policy and terms for the OpenClaw Google OAuth app (used by the Hermes agent) (`noindex`, not in sitemap) |
 | `src/components/`      | Header, Section, SummaryItem, SectionContact        |
 | `src/layouts/Layout.astro` | HTML shell: SEO/OG/JSON-LD head, footer       |
 | `src/styles/global.css`| The entire design (plain CSS, no framework)         |

@@ -1,0 +1,131 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Section from '../../components/Section.astro';
+import SectionContact from '../../components/SectionContact.astro';
+import { site } from '../../data/site';
+---
+
+<Layout
+  title="Privacy Policy | OpenClaw"
+  description="Privacy policy of OpenClaw, a private personal assistant."
+  noindex
+>
+  <h1 class="page-title">OpenClaw: Privacy Policy</h1>
+  <p class="item-desc">Last updated: December 24, 2026</p>
+
+  <Section title="About">
+    <div class="prose">
+      <p>
+        OpenClaw is a private personal assistant operated by {site.name} (Thera Engineering),
+        referred to as "I" below. It connects to Google services so that it can carry
+        out tasks its user asks for. It is intended for my own use and is not offered
+        to the public.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Data accessed">
+    <div class="prose">
+      <p>
+        OpenClaw only accesses a Google account after its owner grants
+        permission on Google's consent screen, and only within the permissions
+        listed there. Depending on those permissions, this may include:
+      </p>
+      <ul>
+        <li>Google Calendar data, such as calendars and events;</li>
+        <li>
+          YouTube data, such as playlists, subscriptions and channel
+          information;
+        </li>
+        <li>
+          data from any other Google service shown on the consent screen and
+          approved there;
+        </li>
+        <li>
+          the OAuth tokens Google issues so that OpenClaw can access these
+          services.
+        </li>
+      </ul>
+      <p>OpenClaw never receives the Google account password.</p>
+    </div>
+  </Section>
+
+  <Section title="How it is used">
+    <div class="prose">
+      <p>
+        Google data is used only to provide the assistant's features: answering
+        its user's questions, and reading, creating or changing items on their
+        behalf. It is not sold, used for advertising, or used to train
+        generalized AI models.
+      </p>
+      <p>
+        OpenClaw's use and transfer of information received from Google APIs to
+        any other app will adhere to the <a
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+          >Google API Services User Data Policy</a
+        >, including the Limited Use requirements.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Sharing">
+    <div class="prose">
+      <p>
+        To carry out a request, OpenClaw may send the relevant data to the AI
+        model provider it is configured to use, and to the infrastructure
+        providers that host it. Data is not otherwise shared with third parties,
+        unless its owner asks for it or the law requires it.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="YouTube">
+    <div class="prose">
+      <p>
+        OpenClaw uses YouTube API Services. Google's handling of data is
+        described in the <a href="https://policies.google.com/privacy"
+          >Google Privacy Policy</a
+        >.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Storage & deletion">
+    <div class="prose">
+      <p>
+        OAuth tokens are stored on the system that runs OpenClaw, with access
+        restricted to me. Google data may also be kept in the assistant's
+        conversation history, memory and logs, for as long as it is useful to
+        provide the service.
+      </p>
+      <p>
+        Access can be revoked at any time from the <a
+          href="https://myaccount.google.com/permissions"
+          >Google account permissions page</a
+        >. To have stored data deleted, contact me at the address below.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Your rights">
+    <div class="prose">
+      <p>
+        Under the GDPR, you may request access to your personal data, or its
+        correction, deletion, restriction or portability. You may withdraw your
+        consent at any time, and lodge a complaint with the French data
+        protection authority, the <a href="https://www.cnil.fr/">CNIL</a>.
+      </p>
+    </div>
+  </Section>
+
+  <Section title="Changes">
+    <div class="prose">
+      <p>
+        Any change to this policy will be published on this page with a new
+        date. See also the <a href="/openclaw/terms/">Terms of Use</a>.
+      </p>
+    </div>
+  </Section>
+
+  <SectionContact />
+</Layout>

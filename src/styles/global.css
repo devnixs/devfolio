@@ -229,6 +229,26 @@ button {
   color: #000;
 }
 
+/* Long-form text (privacy policy, terms) */
+.prose > * + * {
+  margin-top: 1rem;
+}
+.prose ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.prose a {
+  text-decoration: underline;
+}
+.prose a:hover {
+  color: #000;
+}
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c2c54;
+}
+
 /* Footer */
 .footer {
   margin-top: 3rem;
